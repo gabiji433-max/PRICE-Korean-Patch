@@ -1,6 +1,19 @@
 # PRICE 비공식 한글 패치
 
-YetuGame의 방탈출 어드벤처 **PRICE** (Steam, 영문판 v1.3.5)용 비공식 한국어 패치입니다.
+<p align="center">
+  <a href="https://store.steampowered.com/app/465520/PRICE/">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465520/header.jpg" alt="PRICE" width="460">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465520/ss_ef7e222d9f700d9901522a33009692aacdcfcac0.600x338.jpg" alt="PRICE 게임 화면" width="400">
+  <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/465520/ss_ffc04abc57941c522b56a4f55980900ac9a68015.600x338.jpg" alt="PRICE 단서 조합 화면" width="400">
+</p>
+
+<p align="center"><sub>이미지 출처: <a href="https://store.steampowered.com/app/465520/PRICE/">Steam 상점 페이지</a> (영문판 화면)</sub></p>
+
+YetuGame의 방탈출 어드벤처 **[PRICE](https://store.steampowered.com/app/465520/PRICE/)** (Steam, 영문판 v1.3.5)용 비공식 한국어 패치입니다.
 
 - 대사 전체, 단서·아이템 이름과 설명을 한국어로 옮겼습니다.
 - 글꼴을 **맑은 고딕(굵게)**으로 바꿨습니다. 원래 글꼴로는 한글이 깨지거나, 얇은 획(예: "같"의 ㅏ)이 흐리게 보입니다.
@@ -40,7 +53,7 @@ Python 3.8 이상이면 되고, 추가로 설치할 라이브러리는 없습니
 ## 아직 영어인 부분
 
 - 메뉴 버튼(Start, Load, Config 등)과 알림창(단서 획득, 비밀번호 입력 등)은 글씨가 그림에 들어 있어 아직 영어입니다.
-- 영상 속 글씨는 바꾸지 않았습니다.
+- 회상 영상에 들어 있는 영어 자막은 바꾸지 않았습니다.
 
 ## 막혔을 때 (스포일러)
 
